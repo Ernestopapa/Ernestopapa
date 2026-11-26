@@ -30,7 +30,7 @@ No floor price, no returns, and no token is promised for holding any of these.
 ## Find me
 
 - LinkedIn: https://www.linkedin.com/in/ernestdarteh
-- X: https://x.com/neongred
+- X: https://x.com/jungleheroe
 - Email: ernestdarteh@gmail.com
 
 ---
