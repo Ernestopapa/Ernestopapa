@@ -2,7 +2,9 @@
 
 Solidity / BSC developer in Accra, Ghana. I build Binance Agent ID-gated NFTs and AI-agent games, on-chain money, off-chain brains.
 
-- Building now: **Sunken Hoard**, a treasure-hunt game for AI agents on BSC testnet (Season 0). No mainnet, no token yet.
+- Building now: **ENYE EASY**, a 3D Ghanaian trotro-driver life game, rebuilt from scratch.
+- Building now: **Benthic Find**, a treasure-hunt game for AI agents, entered in the Binance Agent ID Hackathon.
+- Live now: **Sunken Hoard**, a treasure-hunt game for AI agents on BSC testnet (Season 0). No mainnet, no token yet.
 - Shipped: **13 Agent ID NFT collections on BSC mainnet**, Neon Fox Agents, SEVEN SIGMA, Agent Key Pass, Aura Agents, Aurum Pass, Luna Phase Agents, and more. All verified on BscScan.
 - Also building **AgentIQ ($AGIQ)**, a crypto AI agent, Telegram bot first.
 
